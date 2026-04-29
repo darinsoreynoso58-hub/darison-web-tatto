@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservar Cita · Piero Tattoo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-logo">
+            <img src="fotos/2.png" alt="Logo Piero Tattoo">
+            <span>PIERO TATTOO</span>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="pagina.html">Inicio</a></li>
+            <li><a href="carrinto.html">Tienda</a></li>
+            <li><a href="agenda.html" class="active">Citas</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+            <li>
+                <a href="carrinto.html" class="nav-cart">
+                    🛒 <span id="nav-cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="page-hero-small">
+        <h1>Agenda tu <em>Cita</em></h1>
+        <p>Reserva tu sesión en minutos · Te confirmamos por WhatsApp</p>
+    </div>
+
+    <main class="agenda-main">
+
+        <div class="agenda-wrapper">
+
+            <!-- Formulario -->
+            <div class="agenda-form-card">
+                <h2>Nueva Reserva</h2>
+
+                <div id="form-success" class="form-success hidden">
+                    <div class="success-icon">✓</div>
+                    <h3>¡Cita reservada!</h3>
+                    <p>Te contactaremos por WhatsApp para confirmar tu sesión.</p>
+                    <button class="btn btn-primary" id="nueva-cita-btn">Hacer otra reserva</button>
+                </div>
+
+                <form id="agenda-form" novalidate>
+
+    <!-- DATOS PERSONALES -->
+    <div class="form-group">
+        <label for="nombre">Nombre completo *</label>
+        <input type="text" id="nombre" placeholder="Tu nombre" required>
+        <span class="form-error" id="error-nombre"></span>
+    </div>
+
+    <div class="form-group">
+        <label for="telefono">Teléfono / WhatsApp *</label>
+        <input type="tel" id="telefono" placeholder="+1 849 000 0000" required>
+        <span class="form-error" id="error-telefono"></span>
+    </div>
+
+    <!-- FECHA Y HORA -->
+    <div class="form-row">
+        <div class="form-group">
+            <label for="fecha">Fecha *</label>
+            <input type="date" id="fecha" required>
+            <span class="form-error" id="error-fecha"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="hora">Hora *</label>
+            <input type="time" id="hora" min="09:00" max="20:00" required>
+            <span class="form-error" id="error-hora"></span>
+        </div>
+    </div>
+
+    <!-- SERVICIO -->
+    <div class="form-group">
+        <label for="servicio">Tipo de servicio *</label>
+        <select id="servicio" required onchange="cambiarServicio()">
+            <option value="tatuaje">Tatuaje</option>
+            <option value="piercing">Piercing</option>
+        </select>
+    </div>
+
+    <!-- OPCIONES TATUAJE -->
+    <div id="opciones-tatuaje">
+
+        <div class="form-group">
+            <label for="tinta">Tipo de tinta</label>
+            <select id="tinta">
+                <option value="negra">Negra</option>
+                <option value="color">Color</option>
+                <option value="vegana">Tinta vegana</option>
+                <option value="hipoalergenica">Hipoalergénica</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="estilo">Estilo de tatuaje</label>
+            <select id="estilo">
+                <option value="realismo">Realismo</option>
+                <option value="blackwork">Blackwork / Linework</option>
+                <option value="color">Color vibrante</option>
+                <option value="tribal">Tribal</option>
+                <option value="fine-line">Fine Line</option>
+                <option value="cover-up">Cover Up</option>
+            </select>
+        </div>
+
+    </div>
+
+    <!-- OPCIONES PIERCING -->
+    <div id="opciones-piercing" style="display:none;">
+
+        <div class="form-group">
+            <label for="tipo-piercing">Tipo de piercing</label>
+            <select id="tipo-piercing">
+                <option value="nariz">Nariz</option>
+                <option value="lengua">Lengua</option>
+                <option value="ombligo">Ombligo</option>
+                <option value="ceja">Ceja</option>
+                <option value="labio">Labio / Medusa</option>
+            </select>
+        </div>
+
+    </div>
+
+    <!-- ZONA PARA TATUAJE -->
+<div id="zona-tatuaje">
+
+    <div class="form-group">
+        <label for="zona">Zona del cuerpo</label>
+        <select id="zona" name="zona">
+            <option value="brazo">Brazo / Manga</option>
+            <option value="antebrazo">Antebrazo</option>
+            <option value="pecho">Pecho / Torso</option>
+            <option value="espalda">Espalda</option>
+            <option value="pierna">Pierna</option>
+            <option value="mano">Mano / Dedo</option>
+            <option value="cuello">Cuello</option>
+        </select>
+    </div>
+
+</div>
+
+<!-- ZONA PARA PIERCING -->
+<div id="zona-piercing" style="display:none;">
+
+    <div class="form-group">
+        <label for="zona-p">Zona del piercing</label>
+        <select id="zona-p" name="zona-p">
+            <option value="nariz">Nariz</option>
+            <option value="lengua">Lengua</option>
+            <option value="ombligo">Ombligo</option>
+            <option value="ceja">Ceja</option>
+            <option value="labio">Labio / Medusa</option>
+            <option value="oreja">Oreja (helix, lóbulo, tragus)</option>
+        </select>
+    </div>
+
+</div>
+
+    <!-- SALUD -->
+    <div class="form-group">
+        <label for="alergias">¿Eres alérgico a algo?</label>
+        <input type="text" id="alergias" placeholder="Ej: níquel, látex, tinta...">
+    </div>
+
+    <!-- IDEA -->
+    <div class="form-group">
+        <label for="idea">Describe tu idea *</label>
+        <textarea id="idea" rows="4" placeholder="Cuéntanos tu idea..." required></textarea>
+        <span class="form-error" id="error-idea"></span>
+    </div>
+
+    <!-- TERMINOS -->
+    <div class="form-group checkbox-group">
+        <label>
+            <input type="checkbox" id="terminos" required>
+            <span>Acepto ser contactado para confirmar la cita</span>
+        </label>
+        <span class="form-error" id="error-terminos"></span>
+    </div>
+
+    <!-- BOTÓN -->
+    <button type="submit" class="btn btn-primary btn-full">
+        Reservar Cita →
+    </button>
+
+</form>
+</div>
+
+            <!-- Info lateral -->
+            <div class="agenda-info">
+                <div class="info-card">
+                    <h3>🎨 Estilo</h3>
+                    <p>Surrealismo • Minimalismo • Fine Line</p>
+                </div>
+                <div class="info-card">
+                    <h3>🕒 Citas</h3>
+                    <p>Disponibles con previa reservación</p>
+                </div>
+                <div class="info-card">
+                    <h3>⏰ Horarios</h3>
+                    <p>Lunes a Sábado<br>9:00 AM – 8:00 PM</p>
+                </div>
+                <div class="info-card">
+                    <h3>💰 Depósito</h3>
+                    <p>Se requiere un depósito del 30% para confirmar tu cita.</p>
+                </div>
+                <div class="info-card info-tip">
+                    <h3>💡 Tip</h3>
+                    <p>Llega hidratado/a y con la piel limpia. Evita el alcohol 24 horas antes.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <strong>PIERO TATTOO</strong>
+                <p>Arte que se lleva en la piel · Santiago, RD</p>
+            </div>
+            <div class="footer-links">
+                <a href="pagina.html">Inicio</a>
+                <a href="carrinto.html">Tienda</a>
+                <a href="agenda.html">Citas</a>
+                <a href="https://wa.me/18493978591" target="_blank">WhatsApp</a>
+            </div>
+            <p class="footer-copy">© 2026 Piero Tattoo · Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/18493978591" target="_blank" class="whatsapp-fab" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.524 5.849L.057 23.486a.5.5 0 00.619.612l5.77-1.513A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.882a9.875 9.875 0 01-5.031-1.378l-.36-.214-3.734.979.997-3.648-.234-.374A9.878 9.878 0 012.118 12C2.118 6.532 6.532 2.118 12 2.118S21.882 6.532 21.882 12 17.468 21.882 12 21.882z"/></svg>
+    </a>
+
+    <script src="app.js"></script>
+</body>
+</html>

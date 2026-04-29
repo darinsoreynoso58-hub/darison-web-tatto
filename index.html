@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piero Tattoo · Arte que se lleva en la piel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <div class="nav-logo">
+            <img src="fotos/2.png" alt="Logo Piero Tattoo">
+            <span>PIERO TATTOO</span>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="pagina.html" class="active">Inicio</a></li>
+            <li><a href="carrinto.html">Tienda</a></li>
+            <li><a href="agenda.html">Citas</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+            </li>
+            
+                <a href="#carrito-section" class="nav-cart">
+                    🛒 <span id="nav-cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-sub">Estudio de tatuajes · Santiago</p>
+            <h1 class="hero-title">PIERO<br><em>TATTOO</em></h1>
+            <p class="hero-desc">Arte permanente. Diseños únicos. Técnica impecable.</p>
+            <div class="hero-btns">
+                <a href="agenda.html" class="btn btn-primary">Reservar Cita</a>
+                <a href="#galeria" class="btn btn-outline">Ver Galería</a>
+            </div>
+        </div>
+        <div class="hero-scroll">↓</div>
+    </header>
+
+    <main>
+
+        <!-- SOBRE NOSOTROS -->
+        <section class="about" id="about">
+            <div class="about-text">
+                <span class="section-label">Quiénes somos</span>
+                <h2>Arte con identidad,<br>calidad premium</h2>
+                <div class="divider"></div>
+                <p>Somos un estudio especializado en tatuajes personalizados donde la elegancia y la expresión urbana se fusionan para crear arte con identidad. Utilizamos materiales completamente esterilizados y técnicas avanzadas, garantizando seguridad, precisión y calidad en cada trabajo.</p>
+                <p>Cada diseño es una obra única creada con pasión, carácter y una atención especial a cada detalle.</p>
+                <a href="agenda.html" class="btn btn-primary" style="margin-top:1.5rem">Agenda tu cita →</a>
+            </div>
+            <div class="about-stats">
+                <div class="stat-card">
+                    <span class="stat-num">500+</span>
+                    <span class="stat-label">Tatuajes realizados</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">5★</span>
+                    <span class="stat-label">Valoración promedio</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">100%</span>
+                    <span class="stat-label">Materiales esterilizados</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">∞</span>
+                    <span class="stat-label">Diseños personalizados</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERÍA -->
+        <section class="gallery-section" id="galeria">
+            <div class="section-header">
+                <span class="section-label">Nuestro trabajo</span>
+                <h2>Galería de Arte</h2>
+            </div>
+
+            <!-- Filtros -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="hombre">Hombre</button>
+                <button class="filter-btn" data-filter="mujer">Mujer</button>
+                <button class="filter-btn" data-filter="pequeño">Pequeños</button>
+            </div>
+
+            <div class="gallery-grid" id="gallery-grid">
+                <div class="gallery-item" data-cat="hombre">
+                    <img src="fotos/taruaje de hombre.jpeg" alt="Tatuaje brazo completo de hombre" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Brazo Completo</h3>
+                        <p>Manga realista</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-cat="mujer">
+                    <img src="fotos/tatuaje de muje llamativo.jpeg" alt="Tattoo de Harley Quinn" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Harley Quinn</h3>
+                        <p>Color vibrante</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-cat="pequeño">
+                    <img src="fotos/tatuaje para amiga de 3 .jpeg" alt="Tatuajes para amigas" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Tattoo para Amigas</h3>
+                        <p>Diseño minimalista</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-cat="hombre">
+                    <img src="fotos/tatto de un guerrero.jpeg" alt="Tatuaje guerrero" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Guerrero</h3>
+                        <p>Blackwork</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-cat="pequeño">
+                    <img src="fotos/tatto de conejo.jpeg" alt="Tatuaje mano" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Tatuaje de Mano</h3>
+                        <p>Fine line</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-cat="hombre">
+                    <img src="fotos/tatto de un leon.jpeg" alt="León realista" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>León Realista</h3>
+                        <p>Realismo</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-cat="hombre">
+                    <img src="fotos/tatuaje subrealista.jpg" alt="Guerrero" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Tribal</h3>
+                        <p>Blackwork</p>
+                    </div>
+                </div>
+            
+
+            <div class="gallery-item" data-cat="hombre">
+                    <img src="fotos/tatuaje subrealista.jpeg" alt="Guerrero" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Surrealismo</h3>
+                        <p>Diseño creativo que mezcla elementos reales e imaginarios con alto nivel artístico</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LIGHTBOX -->
+        <div class="lightbox" id="lightbox">
+            <button class="lightbox-close" id="lightbox-close">✕</button>
+            <button class="lightbox-prev" id="lightbox-prev">‹</button>
+            <img src="" alt="" id="lightbox-img">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+            <button class="lightbox-next" id="lightbox-next">›</button>
+        </div>
+
+        <!-- SERVICIOS -->
+        <section class="services">
+            <div class="section-header">
+                <span class="section-label">Lo que ofrecemos</span>
+                <h2>Servicios</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">Tatuajes</div>
+                    <h3>Tatuajes Personalizados</h3>
+                    <p>Diseñamos tatuajes únicos adaptados a tu estilo, con asesoría profesional desde la idea hasta el resultado final.</p>
+                    <span>Desde $80 USD</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">Cover Up</div>
+                    <h3>Cover Up</h3>
+                    <p>Transformamos tatuajes antiguos en nuevas piezas artísticas con técnicas avanzadas de cobertura.</p>
+                    <span>Desde $100 USD</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">Piercing</div>
+                    <h3>Piercing Profesional</h3>
+                    <p>Realizamos perforaciones seguras con materiales esterilizados y asesoría en el cuidado posterior.</p>
+                    <span>Desde $10 USD</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">Asesoría</div>
+                    <h3>Diseño y Asesoría</h3>
+                    <p>Te ayudamos a crear el diseño ideal según tu estilo, zona del cuerpo y tipo de tatuaje.</p>
+                    <span>Consulta Gratis</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA WHATSAPP -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>¿Listo para tu próximo tatuaje?</h2>
+                <p>Escríbenos por WhatsApp y te respondemos de inmediato</p>
+                <a href="https://wa.me/18493978591" target="_blank" class="btn btn-whatsapp">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.524 5.849L.057 23.486a.5.5 0 00.619.612l5.77-1.513A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.882a9.875 9.875 0 01-5.031-1.378l-.36-.214-3.734.979.997-3.648-.234-.374A9.878 9.878 0 012.118 12C2.118 6.532 6.532 2.118 12 2.118S21.882 6.532 21.882 12 17.468 21.882 12 21.882z"/></svg>
+                    Chatear por WhatsApp
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <strong>PIERO TATTOO</strong>
+                <p>Arte que se lleva en la piel · Santiago, RD</p>
+            </div>
+            <div class="footer-links">
+                <a href="pagina.html">Inicio</a>
+                <a href="carrinto.html">Tienda</a>
+                <a href="agenda.html">Citas</a>
+                <a href="https://wa.me/18493978591" target="_blank">WhatsApp</a>
+            </div>
+            <p class="footer-copy">© 2026 Piero Tattoo · Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/18493978591" target="_blank" class="whatsapp-fab" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.524 5.849L.057 23.486a.5.5 0 00.619.612l5.77-1.513A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.882a9.875 9.875 0 01-5.031-1.378l-.36-.214-3.734.979.997-3.648-.234-.374A9.878 9.878 0 012.118 12C2.118 6.532 6.532 2.118 12 2.118S21.882 6.532 21.882 12 17.468 21.882 12 21.882z"/></svg>
+    </a>
+
+    <script src="app.js"></script>
+</body>
+</html>
